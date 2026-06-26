@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="0; url=login.html" />
+  <title>GUVI App</title>
+</head>
+<body>
+  <p>Redirecting to <a href="login.html">login page</a>…</p>
+  <script>
+    // If a session token exists, go straight to profile
+    if (localStorage.getItem('session_token')) {
+      window.location.href = 'profile.html';
+    } else {
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>
